@@ -1,0 +1,9 @@
+venv/
+*.so
+*.zip
+__pycache__/
+logs/
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+
